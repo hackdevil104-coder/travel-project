@@ -51,7 +51,7 @@ const Booking = () => {
   }
 
   try {
-    const response = await fetch("http://3.27.255.175:7070/api/booking", {
+    const response = await fetch("https://travel-project-6uvd.onrender.com/api/booking", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
